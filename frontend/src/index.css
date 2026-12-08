@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/*
+ * Minimalism & Swiss Style Semantic Design Tokens
+ * Light & Dark modes with >= 4.5:1 text contrast, sharp 0px-2px geometry,
+ * zero decorative shadows, and visible keyboard focus rings.
+ */
+:root {
+  color-scheme: light;
+
+  /* Surface & Text */
+  --color-bg: #ffffff;
+  --color-fg: #09090b;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f4f4f5;
+  --color-muted: #f4f4f5;
+  --color-muted-fg: #52525b;
+
+  /* Borders */
+  --color-border: #e4e4e7;
+  --color-border-strong: #18181b;
+
+  /* Single Primary Accent (Swiss Cobalt / Ink) */
+  --color-primary: #09090b;
+  --color-primary-hover: #27272a;
+  --color-primary-fg: #ffffff;
+  --color-accent: #0f766e;
+  --color-accent-subtle: #f0fdfa;
+  --color-accent-fg: #115e59;
+  --color-accent-border: #99f6e4;
+
+  /* Status Semantics */
+  --color-warning-bg: #fffbeb;
+  --color-warning-fg: #78350f;
+  --color-warning-border: #fcd34d;
+  --color-danger-bg: #fef2f2;
+  --color-danger-fg: #7f1d1d;
+  --color-danger-border: #dc2626;
+  --color-banner-bg: #09090b;
+  --color-banner-fg: #fafafa;
+  --color-banner-accent: #facc15;
+
+  /* Charts */
+  --color-chart-primary: #09090b;
+  --color-chart-secondary: #0f766e;
+  --color-chart-grid: #e4e4e7;
+
+  /* Focus, Geometry & Motion */
+  --color-ring: #09090b;
+  --radius-sharp: 0px;
+  --radius-subtle: 2px;
+  --shadow-card: none;
+  --header-height: 4rem;
+  --transition-ui: 180ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* Typography */
+  --font-sans: "Inter", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --color-bg: #09090b;
+  --color-fg: #fafafa;
+  --color-surface: #111114;
+  --color-surface-subtle: #18181b;
+  --color-muted: #27272a;
+  --color-muted-fg: #a1a1aa;
+
+  --color-border: #27272a;
+  --color-border-strong: #fafafa;
+
+  --color-primary: #fafafa;
+  --color-primary-hover: #e4e4e7;
+  --color-primary-fg: #09090b;
+  --color-accent: #2dd4bf;
+  --color-accent-subtle: #042f2e;
+  --color-accent-fg: #99f6e4;
+  --color-accent-border: #115e59;
+
+  --color-warning-bg: #271b07;
+  --color-warning-fg: #fde68a;
+  --color-warning-border: #b45309;
+  --color-danger-bg: #2a0a0a;
+  --color-danger-fg: #fecaca;
+  --color-danger-border: #ef4444;
+  --color-banner-bg: #18181b;
+  --color-banner-fg: #fafafa;
+  --color-banner-accent: #facc15;
+
+  --color-chart-primary: #fafafa;
+  --color-chart-secondary: #2dd4bf;
+  --color-chart-grid: #27272a;
+
+  --color-ring: #fafafa;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: calc(var(--header-height) + 1rem);
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
