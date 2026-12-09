@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: intelligent-disease-prediction-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: LOG_LEVEL
+        value: INFO
+      - key: MODELS_DIR
+        value: models
+      - key: DATABASE_URL
+        value: sqlite:////tmp/app_metadata.db
+      - key: ALLOWED_ORIGINS
+        value: http://localhost:5173

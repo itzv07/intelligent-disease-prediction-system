@@ -31,10 +31,12 @@ htmlcov/
 *.sqlite3
 *.log
 
-# Data & Model Artifacts (reproducibly generated)
+# Data & Model Artifacts (reproducibly generated; track verified v1 release bundle)
 data/processed/
 models/*.joblib
 models/*.json
+!models/disease_classifier_v1.joblib
+!models/model_manifest.json
 
 # Frontend
 frontend/node_modules/

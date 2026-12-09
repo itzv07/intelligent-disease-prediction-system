@@ -1,0 +1,132 @@
+{
+  "artifact_filename": "disease_classifier_v1.joblib",
+  "artifact_sha256": "c4558e829b837ef6a0be539b36f6482d5faa55b0e69a2f701a347a5e2e86be0a",
+  "model_version": "1.0.0",
+  "model_name": "Random Forest",
+  "n_classes": 41,
+  "vocabulary_size": 131,
+  "dataset_fingerprint": "ebbd391c4ba4d64f57a00eb3d0a55f0ca9b920b0c5de6b9af4234e72519c9618",
+  "trained_at_utc": "2026-12-08T17:33:33.048905+00:00",
+  "evaluation_metrics": {
+    "validation": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "min_class_recall": 1.0,
+      "log_loss": 0.300093968257318,
+      "brier_score": 0.09160901639344263
+    },
+    "test": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_precision": 1.0,
+      "weighted_recall": 1.0,
+      "weighted_f1": 1.0,
+      "min_class_recall": 1.0,
+      "log_loss": 0.25926103399028755,
+      "brier_score": 0.07286147540983608
+    }
+  },
+  "package_versions": {
+    "python": "3.14.6",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "shap": "0.54.1",
+    "joblib": "1.6.0"
+  },
+  "config": {
+    "random_state": 42,
+    "split_strategy": "deduplicated_pattern_stratified",
+    "split_sizes": {
+      "train": 182,
+      "validation": 61,
+      "test": 61
+    },
+    "min_known_symptoms": 2,
+    "abstention_max_proba_threshold": 0.15
+  },
+  "global_shap_importance": [
+    {
+      "symptom": "loss_of_appetite",
+      "mean_abs_shap": 0.003985016111451504
+    },
+    {
+      "symptom": "abdominal_pain",
+      "mean_abs_shap": 0.0036321029110098603
+    },
+    {
+      "symptom": "high_fever",
+      "mean_abs_shap": 0.0033530782553062516
+    },
+    {
+      "symptom": "nausea",
+      "mean_abs_shap": 0.0032510852603508922
+    },
+    {
+      "symptom": "joint_pain",
+      "mean_abs_shap": 0.002736251787384572
+    },
+    {
+      "symptom": "headache",
+      "mean_abs_shap": 0.0026591963148360816
+    },
+    {
+      "symptom": "itching",
+      "mean_abs_shap": 0.002587411862673541
+    },
+    {
+      "symptom": "vomiting",
+      "mean_abs_shap": 0.0025784265510811082
+    },
+    {
+      "symptom": "fatigue",
+      "mean_abs_shap": 0.002573371094654458
+    },
+    {
+      "symptom": "yellowish_skin",
+      "mean_abs_shap": 0.0022691460170154738
+    },
+    {
+      "symptom": "skin_rash",
+      "mean_abs_shap": 0.002154855102957178
+    },
+    {
+      "symptom": "yellowing_of_eyes",
+      "mean_abs_shap": 0.002098987839238143
+    },
+    {
+      "symptom": "malaise",
+      "mean_abs_shap": 0.002078014747346668
+    },
+    {
+      "symptom": "chills",
+      "mean_abs_shap": 0.00206001724247249
+    },
+    {
+      "symptom": "muscle_pain",
+      "mean_abs_shap": 0.001878898161903502
+    },
+    {
+      "symptom": "weight_loss",
+      "mean_abs_shap": 0.0017868783755531248
+    },
+    {
+      "symptom": "diarrhoea",
+      "mean_abs_shap": 0.0017808126230646037
+    },
+    {
+      "symptom": "sweating",
+      "mean_abs_shap": 0.001755821063209811
+    },
+    {
+      "symptom": "mild_fever",
+      "mean_abs_shap": 0.0015648609901193226
+    },
+    {
+      "symptom": "red_spots_over_body",
+      "mean_abs_shap": 0.001525313393096851
+    }
+  ]
+}
